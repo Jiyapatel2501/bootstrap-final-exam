@@ -1,0 +1,25 @@
+@media(max-width:575px){
+    .about-content-xs{
+        height: 100vh;
+    }
+}
+@media(min-width:576px){
+    .about-content-s{
+        height: 100vh;
+    }
+}
+@media(min-width:992px){
+    .about-content-l{
+        height: 70vh;
+    }
+}
+@media(min-width:1200px){
+    .about-content-xl{
+        height: 80vh;
+    }
+}
+@media(min-width:1400px){
+    .about-content-xxl{
+        height: 80vh;
+    }
+}

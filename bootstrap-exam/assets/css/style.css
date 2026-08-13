@@ -1,0 +1,47 @@
+.btn-danger{
+    --bs-btn-bg: #dc3545;
+}
+
+.body-color{
+    height:100vh;
+}
+
+.about-content{
+    height: 80vh;
+    box-shadow: 10px 10px 10px #1e1d1d85;
+}
+.nav-item a:hover{
+    scale: 1.2;
+    color:#dc3545 ;
+}
+
+.about-desc h1{
+    position: relative;
+}
+.about-desc h1::after{
+    content: "";
+    position: absolute;
+    bottom:-10px;
+    left: 0;
+    width: 30%;
+    height: 4px;
+    background-color:#dc3545 ;
+}
+
+ .about-img{
+    border: 10px solid #DC3545;
+ }
+.rounded-circle {
+    border-radius: 50% !important;
+    border-bottom-right-radius: 0 !important;
+}
+.my-img{
+    margin: 22px 29px 20px 34px;
+    width: 90%;
+    height: 90%;
+}
+.about-img img{
+    border: 10px solid black;
+}
+
+
